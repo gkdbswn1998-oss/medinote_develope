@@ -16,7 +16,6 @@ public class StringEncryptionConverter implements AttributeConverter<String, Str
     @Override
     public String convertToDatabaseColumn(String attribute) {
         if (attribute == null) return null;
-        System.out.println("[StringConverter] ToDB: " + attribute);
         EncryptionUtils utils = getEncryptionUtils();
         if (utils == null) {
             System.err.println("[StringConverter Error] EncryptionUtils is NULL");
@@ -28,7 +27,6 @@ public class StringEncryptionConverter implements AttributeConverter<String, Str
     @Override
     public String convertToEntityAttribute(String dbData) {
         if (dbData == null) return null;
-        System.out.println("[StringConverter] FromDB: " + dbData);
         EncryptionUtils utils = getEncryptionUtils();
         if (utils == null) {
             System.err.println("[StringConverter Error] EncryptionUtils is NULL");

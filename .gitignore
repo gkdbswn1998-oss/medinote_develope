@@ -25,3 +25,8 @@ test_db.sh
 # Smart pill 3D/CAD generated artifacts
 smart_pill_box*.stl
 smart_pill_box*.scad
+
+# Temporary local test/output folders
+output/
+tmp/
+frontend-test/

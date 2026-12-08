@@ -1,0 +1,7 @@
+# Exclude teammate frontend/AI subprojects and static snapshots from backend language statistics
+frontend/** linguist-vendored
+mobile-expo/** linguist-vendored
+ai-server/** linguist-vendored
+qdrant-snapshots/** linguist-vendored
+docs/** linguist-vendored
+smartpill/** linguist-vendored

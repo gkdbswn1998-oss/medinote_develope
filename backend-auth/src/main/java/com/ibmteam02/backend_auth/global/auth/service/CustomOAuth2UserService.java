@@ -22,7 +22,6 @@ public class CustomOAuth2UserService extends DefaultOAuth2UserService {
         OAuth2User oAuth2User = super.loadUser(userRequest);
 
         try {
-            System.out.println("OAuth2 User Attributes: " + oAuth2User.getAttributes());
 
             String registrationId = userRequest.getClientRegistration().getRegistrationId();
 

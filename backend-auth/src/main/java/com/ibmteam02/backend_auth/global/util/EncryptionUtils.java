@@ -33,7 +33,6 @@ public class EncryptionUtils {
     public String encrypt(String plainText) {
         if (plainText == null) return null;
         try {
-            System.out.println("[EncryptionUtils] Encrypting: " + plainText);
             //벡터 초기화, 생성될때마다 암호화 랜덤 설정
             byte[] iv = new byte[IV_LENGTH_BYTE];
             new SecureRandom().nextBytes(iv);
@@ -64,7 +63,6 @@ public class EncryptionUtils {
     public String decrypt(String cipherText) {
         if (cipherText == null) return null;
         try {
-            System.out.println("[EncryptionUtils] Decrypting: " + cipherText);
             byte[] decode = Base64.getDecoder().decode(cipherText);
 
             // 저장된 바이트 배열에서 IV(앞 12바이트)와 암호문(나머지)을 분리

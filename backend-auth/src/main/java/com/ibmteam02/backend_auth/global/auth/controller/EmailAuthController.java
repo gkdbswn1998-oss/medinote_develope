@@ -24,7 +24,6 @@ public class EmailAuthController {
     //이메일 인증번호 확인 검증 API
     @PostMapping("/verify")
     public ResponseEntity<?> verifyEmail(@RequestBody EmailRequest emailRequest) {
-        System.out.println("인증코드: " + emailRequest.getCode());
         boolean isVerified = emailService.verifyCode(emailRequest.getEmail(), emailRequest.getCode());
 
         if (isVerified) {

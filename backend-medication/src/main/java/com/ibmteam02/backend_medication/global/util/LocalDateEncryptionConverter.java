@@ -27,7 +27,6 @@ public class LocalDateEncryptionConverter implements AttributeConverter<LocalDat
     @Override
     public String convertToDatabaseColumn(LocalDate attribute) {
         if (attribute == null) return null;
-        System.out.println("[LocalDateConverter] ToDB: " + attribute);
         EncryptionUtils utils = getEncryptionUtils();
         if (utils == null) {
             System.err.println("[LocalDateConverter Error] EncryptionUtils is NULL");
@@ -41,7 +40,6 @@ public class LocalDateEncryptionConverter implements AttributeConverter<LocalDat
     @Override
     public LocalDate convertToEntityAttribute(String dbData) {
         if (dbData == null) return null;
-        System.out.println("[LocalDateConverter] FromDB: " + dbData);
         EncryptionUtils utils = getEncryptionUtils();
         if (utils == null) {
             System.err.println("[LocalDateConverter Error] EncryptionUtils is NULL");
